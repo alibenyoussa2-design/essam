@@ -1,0 +1,22 @@
+:root { --gold: #D4AF37; --brown: #2C1810; --soft: #4A3224; --white: #F4EBD0; }
+
+body { background: var(--brown); color: var(--white); font-family: 'Arial', sans-serif; margin: 0; padding-bottom: 50px; }
+
+.header { background: #1a0f0a; padding: 20px; text-align: center; border-bottom: 2px solid var(--gold); }
+#secret-trigger { color: var(--gold); margin: 0; cursor: default; user-select: none; }
+
+.container { max-width: 900px; margin: 20px auto; padding: 20px; background: var(--soft); border-radius: 15px; border: 1px solid var(--gold); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px; margin: 20px 0; }
+.card { background: var(--brown); border: 1px solid var(--gold); padding: 10px; border-radius: 10px; text-align: center; cursor: pointer; }
+.card img { width: 100%; height: 110px; object-fit: cover; border-radius: 5px; }
+.selected { border: 3px solid #fff !important; box-shadow: 0 0 15px var(--gold); }
+
+input, select { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--gold); background: #1a0f0a; color: white; margin-bottom: 10px; box-sizing: border-box; }
+
+.btn-action { background: var(--gold); color: var(--brown); border: none; padding: 15px; width: 100%; font-weight: bold; cursor: pointer; border-radius: 8px; }
+
+.hidden { display: none; }
+.order-item { background: white; color: black; padding: 15px; margin-bottom: 15px; border-radius: 8px; border-right: 8px solid var(--gold); text-align: right; }
+
+#clear-btn { background: red; color: white; border: none; padding: 10px; cursor: pointer; width: 100%; border-radius: 5px; margin-top: 20px; }

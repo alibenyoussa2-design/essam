@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>кицб кеЧу - ЧсуЪЬб ЧсЮЧе</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1 id="secret-trigger">кицб кеЧу</h1>
+</div>
+
+<div id="customer-page" class="container">
+    <h3>1- ЧЮЪб фцк Чскиб:</h3>
+    <div id="perfumesDisplay" class="grid"></div>
+
+    <div id="bottle-section" class="hidden">
+        <hr>
+        <h3>2- ЧЮЪб дпс ЧсоЧбцбЩ:</h3>
+        <div id="bottlesDisplay" class="grid"></div>
+    </div>
+
+    <div id="user-info-section" class="hidden">
+        <hr>
+        <h3>3- уксцуЧЪ ЧсисШ:</h3>
+        <input type="text" id="custName" placeholder="ЧсЧгу ЧспЧус">
+        <input type="tel" id="custPhone" placeholder="боу ЧсхЧЪн">
+        <input type="text" id="custAddress" placeholder="ЧскфцЧф">
+        <input type="number" id="userBudget" placeholder="ЧсуэвЧфэЩ (ЯЬ)">
+        <button class="btn-action" onclick="submitOrder()">ХбгЧс ЧсисШ</button>
+    </div>
+</div>
+
+<div id="admin-page" class="container hidden">
+    <div id="login-section">
+        <h3>ЯЮцс ЧсХЯЧбЩ</h3>
+        <input type="password" id="adminPass" placeholder="псуЩ Чсубцб">
+        <button class="btn-action" onclick="login()">ЯЮцс</button>
+    </div>
+    <div id="admin-content" class="hidden">
+        <div class="admin-panel">
+            <h3>ХжЧнЩ (киб / оЧбцбЩ)</h3>
+            <select id="uploadType">
+                <option value="perfume">ХжЧнЩ киб</option>
+                <option value="bottle">ХжЧнЩ оЧбцбЩ</option>
+            </select>
+            <input type="text" id="itemName" placeholder="ЧсЧгу">
+            <input type="file" id="itemFile" accept="image/*">
+            <button onclick="uploadItem()" class="btn-action" style="background: #28a745; color: white;">Энй цфдб</button>
+        </div>
+        <hr>
+        <h3>ЧсисШЧЪ ЧсцЧбЯЩ</h3>
+        <div id="ordersList"></div>
+        <button onclick="clearSystem()" id="clear-btn">Ънбэл ЧсуЪЬб ШЧспЧус</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
